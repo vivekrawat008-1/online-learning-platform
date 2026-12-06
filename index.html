@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EduSpark – an online learning platform with expert-led courses in web development, data, design and AI.">
+  <title>EduSpark | Online Learning Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ========== HEADER / NAV ========== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand">
+        <img src="images/logo.svg" alt="EduSpark logo" width="40" height="40">
+        <span>EduSpark</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li class="has-dropdown">
+            <a href="#courses" aria-haspopup="true">Courses &#9662;</a>
+            <ul class="dropdown">
+              <li><a href="#courses">Web Development</a></li>
+              <li><a href="#courses">Data &amp; AI</a></li>
+              <li><a href="#courses">Design</a></li>
+            </ul>
+          </li>
+          <li><a href="#features">Why Us</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#contact" class="btn btn-small">Join Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ========== HERO ========== -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">Learn without limits</p>
+          <h1>Upgrade your skills with <span class="highlight">expert-led</span> online courses</h1>
+          <p class="tagline">Join 50,000+ learners mastering coding, design and data science through hands-on projects and live mentorship.</p>
+          <div class="hero-cta">
+            <a href="#courses" class="btn">Explore Courses</a>
+            <a href="#pricing" class="btn btn-outline">View Plans</a>
+          </div>
+          <ul class="hero-stats">
+            <li><strong>200+</strong> Courses</li>
+            <li><strong>50k+</strong> Students</li>
+            <li><strong>4.8&#9733;</strong> Rating</li>
+          </ul>
+        </div>
+        <figure class="hero-figure">
+          <img src="images/hero.svg" alt="Illustration of a laptop showing a video lesson with a progress bar" width="520" height="400">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ========== FEATURES ========== -->
+    <section id="features" class="section section-alt">
+      <div class="container">
+        <header class="section-head">
+          <h2>Why learn with EduSpark?</h2>
+          <p>Everything you need to go from beginner to job-ready.</p>
+        </header>
+        <div class="grid grid-4">
+          <article class="feature">
+            <span class="icon" aria-hidden="true">&#127909;</span>
+            <h3>HD Video Lessons</h3>
+            <p>Learn at your own pace with bite-sized lectures.</p>
+          </article>
+          <article class="feature">
+            <span class="icon" aria-hidden="true">&#128736;</span>
+            <h3>Hands-on Projects</h3>
+            <p>Build a real portfolio with guided capstones.</p>
+          </article>
+          <article class="feature">
+            <span class="icon" aria-hidden="true">&#128101;</span>
+            <h3>Live Mentors</h3>
+            <p>Weekly doubt-clearing sessions with industry experts.</p>
+          </article>
+          <article class="feature">
+            <span class="icon" aria-hidden="true">&#127891;</span>
+            <h3>Certificates</h3>
+            <p>Earn shareable certificates on completion.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== COURSES (CSS Grid cards + sidebar filter) ========== -->
+    <section id="courses" class="section">
+      <div class="container">
+        <header class="section-head">
+          <h2>Popular Courses</h2>
+          <p>Handpicked programs loved by our learners.</p>
+        </header>
+
+        <div class="courses-layout">
+          <aside class="filters" aria-label="Course filters">
+            <h3>Filter courses</h3>
+            <form action="#" method="get">
+              <fieldset>
+                <legend>Category</legend>
+                <label><input type="checkbox" name="cat" value="web" checked> Web Development</label>
+                <label><input type="checkbox" name="cat" value="data"> Data &amp; AI</label>
+                <label><input type="checkbox" name="cat" value="design"> Design</label>
+                <label><input type="checkbox" name="cat" value="cloud"> Cloud</label>
+              </fieldset>
+              <fieldset>
+                <legend>Level</legend>
+                <label><input type="radio" name="level" value="all" checked> All levels</label>
+                <label><input type="radio" name="level" value="beginner"> Beginner</label>
+                <label><input type="radio" name="level" value="advanced"> Advanced</label>
+              </fieldset>
+              <label for="sort" class="block-label">Sort by</label>
+              <select id="sort" name="sort">
+                <option>Most popular</option>
+                <option>Newest</option>
+                <option>Highest rated</option>
+              </select>
+            </form>
+          </aside>
+
+          <div class="grid grid-3 course-grid">
+            <article class="card">
+              <img src="images/course-web.svg" alt="Web development course thumbnail with code brackets" width="400" height="240" loading="lazy">
+              <div class="card-body">
+                <span class="tag">Beginner</span>
+                <h3>Responsive Web Design</h3>
+                <p>Master HTML5, CSS3, Flexbox and Grid.</p>
+                <ul class="meta"><li>&#9201; 24 hrs</li><li>&#9733; 4.9</li></ul>
+                <a href="#contact" class="btn btn-small">Enroll</a>
+              </div>
+            </article>
+            <article class="card">
+              <img src="images/course-python.svg" alt="Python programming course thumbnail" width="400" height="240" loading="lazy">
+              <div class="card-body">
+                <span class="tag">Beginner</span>
+                <h3>Python Programming</h3>
+                <p>Write clean Python from scratch to automation.</p>
+                <ul class="meta"><li>&#9201; 30 hrs</li><li>&#9733; 4.8</li></ul>
+                <a href="#contact" class="btn btn-small">Enroll</a>
+              </div>
+            </article>
+            <article class="card">
+              <img src="images/course-design.svg" alt="UI UX design course thumbnail" width="400" height="240" loading="lazy">
+              <div class="card-body">
+                <span class="tag">Intermediate</span>
+                <h3>UI/UX Design Essentials</h3>
+                <p>Design beautiful, usable interfaces in Figma.</p>
+                <ul class="meta"><li>&#9201; 18 hrs</li><li>&#9733; 4.7</li></ul>
+                <a href="#contact" class="btn btn-small">Enroll</a>
+              </div>
+            </article>
+            <article class="card">
+              <img src="images/course-data.svg" alt="Data science course thumbnail with summation symbol" width="400" height="240" loading="lazy">
+              <div class="card-body">
+                <span class="tag">Intermediate</span>
+                <h3>Data Science with Pandas</h3>
+                <p>Analyse and visualise real-world datasets.</p>
+                <ul class="meta"><li>&#9201; 36 hrs</li><li>&#9733; 4.8</li></ul>
+                <a href="#contact" class="btn btn-small">Enroll</a>
+              </div>
+            </article>
+            <article class="card">
+              <img src="images/course-ai.svg" alt="Machine learning course thumbnail" width="400" height="240" loading="lazy">
+              <div class="card-body">
+                <span class="tag">Advanced</span>
+                <h3>Machine Learning A–Z</h3>
+                <p>Build and deploy ML models step by step.</p>
+                <ul class="meta"><li>&#9201; 45 hrs</li><li>&#9733; 4.9</li></ul>
+                <a href="#contact" class="btn btn-small">Enroll</a>
+              </div>
+            </article>
+            <article class="card">
+              <img src="images/course-cloud.svg" alt="Cloud computing course thumbnail with a cloud symbol" width="400" height="240" loading="lazy">
+              <div class="card-body">
+                <span class="tag">Advanced</span>
+                <h3>Cloud Computing Basics</h3>
+                <p>Deploy scalable apps on modern cloud platforms.</p>
+                <ul class="meta"><li>&#9201; 28 hrs</li><li>&#9733; 4.6</li></ul>
+                <a href="#contact" class="btn btn-small">Enroll</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS ========== -->
+    <section id="testimonials" class="section section-alt">
+      <div class="container">
+        <header class="section-head">
+          <h2>What our students say</h2>
+          <p>Real stories from real learners.</p>
+        </header>
+        <div class="grid grid-3">
+          <article class="testimonial">
+            <blockquote>“The projects felt like real work. I landed my first front-end job within two months.”</blockquote>
+            <footer>
+              <img src="images/user1.svg" alt="Portrait avatar of Aarav Sharma" width="48" height="48">
+              <div><strong>Aarav Sharma</strong><span>Front-end Developer</span></div>
+            </footer>
+          </article>
+          <article class="testimonial">
+            <blockquote>“Mentors answered my doubts the same day. The best learning experience I’ve had online.”</blockquote>
+            <footer>
+              <img src="images/user2.svg" alt="Portrait avatar of Priya Verma" width="48" height="48">
+              <div><strong>Priya Verma</strong><span>Data Analyst</span></div>
+            </footer>
+          </article>
+          <article class="testimonial">
+            <blockquote>“Clear, structured and affordable. The certificate really boosted my résumé.”</blockquote>
+            <footer>
+              <img src="images/user3.svg" alt="Portrait avatar of Rohan Mehta" width="48" height="48">
+              <div><strong>Rohan Mehta</strong><span>UI Designer</span></div>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PRICING ========== -->
+    <section id="pricing" class="section">
+      <div class="container">
+        <header class="section-head">
+          <h2>Simple, transparent pricing</h2>
+          <p>Choose the plan that fits your goals.</p>
+        </header>
+        <div class="grid grid-3 pricing-grid">
+          <article class="plan">
+            <h3>Free</h3>
+            <p class="price">₹0<small>/month</small></p>
+            <ul>
+              <li>5 free courses</li>
+              <li>Community access</li>
+              <li class="off">Mentor support</li>
+              <li class="off">Certificates</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline">Get Started</a>
+          </article>
+          <article class="plan featured">
+            <span class="badge">Most Popular</span>
+            <h3>Pro</h3>
+            <p class="price">₹799<small>/month</small></p>
+            <ul>
+              <li>All 200+ courses</li>
+              <li>Weekly live mentor sessions</li>
+              <li>Verified certificates</li>
+              <li>Project reviews</li>
+            </ul>
+            <a href="#contact" class="btn">Choose Pro</a>
+          </article>
+          <article class="plan">
+            <h3>Teams</h3>
+            <p class="price">₹2,499<small>/month</small></p>
+            <ul>
+              <li>Up to 20 learners</li>
+              <li>Admin dashboard</li>
+              <li>Progress analytics</li>
+              <li>Priority support</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline">Contact Sales</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FAQ (accordion – no JS) ========== -->
+    <section id="faq" class="section section-alt">
+      <div class="container narrow">
+        <header class="section-head">
+          <h2>Frequently asked questions</h2>
+        </header>
+        <details class="faq" open>
+          <summary>Do I need prior experience?</summary>
+          <p>No. Our beginner tracks start from the basics and build up gradually.</p>
+        </details>
+        <details class="faq">
+          <summary>Can I learn on my phone?</summary>
+          <p>Yes, the platform is fully responsive and works on any device.</p>
+        </details>
+        <details class="faq">
+          <summary>Is there a refund policy?</summary>
+          <p>We offer a 7-day money-back guarantee on all paid plans.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT FORM ========== -->
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <h2>Start learning today</h2>
+          <p>Fill in the form and our team will help you pick the right course.</p>
+          <ul>
+            <li>&#9993; hello@eduspark.example</li>
+            <li>&#9742; +91 98765 43210</li>
+            <li>&#128205; Gurugram, Haryana, India</li>
+          </ul>
+        </div>
+        <form class="contact-form" action="#" method="post">
+          <div class="field">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" placeholder="e.g. Riya Singh" required>
+          </div>
+          <div class="field">
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          </div>
+          <div class="field">
+            <label for="interest">Course interest</label>
+            <select id="interest" name="interest" required>
+              <option value="">Select a course</option>
+              <option>Web Development</option>
+              <option>Data Science</option>
+              <option>UI/UX Design</option>
+              <option>Machine Learning</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell us about your goals..."></textarea>
+          </div>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a href="#home" class="brand brand-light"><img src="images/logo.svg" alt="" width="36" height="36"><span>EduSpark</span></a>
+        <p>Learn. Build. Grow.</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <ul class="footer-links">
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <ul class="social" aria-label="Social media links">
+        <li><a href="#" aria-label="Twitter">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" fill="none"/></svg></a></li>
+        <li><a href="#" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><rect x="3" y="9" width="4" height="12"/><circle cx="5" cy="5" r="2.2"/><path d="M10 9h4v1.8c.8-1.4 2.3-2 3.8-2 3 0 3.2 2.3 3.2 4.7V21h-4v-6.5c0-1.2-.2-2.2-1.5-2.2S14 13.3 14 14.5V21h-4z"/></svg></a></li>
+        <li><a href="#" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.6 2.6 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.6 2.6 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.6 2.6 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.6 2.6 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg></a></li>
+      </ul>
+    </div>
+    <p class="copyright">&copy; 2026 EduSpark. All rights reserved.</p>
+  </footer>
+</body>
+</html>

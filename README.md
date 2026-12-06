@@ -33,7 +33,7 @@ Semantic tags, descriptive `alt` text, `aria-label` on nav/toggle/social links, 
 
 ## How to run
 Open `index.html` in any browser (keep `style.css` and `images/` beside it).  
-GitHub Pages (optional): `https://<username>.github.io/<repo-name>/`
+GitHub Pages : `https://vivekrawat008-1.github.io/online-learning-platform/`
 
 ## Screenshots
 `screenshot-desktop.png`, `screenshot-mobile.png`
